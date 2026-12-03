@@ -68,12 +68,12 @@ The organization will restrict access to information and systems according to bu
 Minimum requirements include:
 
 Each workforce member must use an individually assigned account for routine access.  \ 
-Multi-factor authentication (MFA) should be required for access to systems containing Confidential or Restricted information. This may include MFA to access the worksite physically, accessing computer systems, or any company information above the public confidentiality level.
-Privileged access should be limited to authorized personnel and separate from routine user access where technically feasible. \
+Multi-factor authentication (MFA) shall be required for access to systems containing Confidential or Restricted information. This may include MFA to access the worksite physically, accessing computer systems, or any company information above the public confidentiality level.
+Privileged access shall be limited to authorized personnel and separate from routine user access where technically feasible. \
 Access rights will be reviewed at least quarterly for privileged accounts and at least semiannually for other in-scope accounts.  \
 Access must be modified or revoked promptly following role changes, termination, contract expiration, or changes in business need. Terminated users' access will be disabled promptly at the coordinated time with Human Resources. \
 Authentication secrets will not be shared or stored in unapproved locations. Suspected credential compromise must be reported immediately.  \
-Authentication and authorization mechanisms should be configured according to approved standards and applicable risk requirements.
+Authentication and authorization mechanisms shall be configured according to approved standards and applicable risk requirements.
 
 # 7. Acceptable Use Policy
 
@@ -133,7 +133,7 @@ Log record details must cover relevant authentication events: \
 # 11. Security Awareness and Training
 All workforce members will be required to complete security awareness training during onboarding, and will be required to take follow up trainings annually afterwards.
 
-Training should address the following as applicable:  \
+Training shall address the following as applicable:  \
 -Phishing, spear phishing, and social engineering tactics.  \
 -Credential protection and MFA.  \
 -Data classification and secure handling.  \
@@ -154,7 +154,7 @@ Eradication and recovery: Remove identified threats, restore affected services, 
 Notification and escalation: Notify management, legal counsel, affected stakeholders, regulators, or contractual partners when required.
 Post-incident review: Document root causes, lessons learned, and corrective actions.
 
-Incident records should include relevant information such as: 
+Incident records shall include relevant information such as: 
 -timelines
 -decisions
 -actions
@@ -169,12 +169,12 @@ Critical systems must be included in documented backup and recovery arrangements
 Identification of critical systems, data, and dependencies must be recorded based on business risk. 
 Defined recovery time objectives (RTOs) and recovery point objectives (RPOs) for critical services must be clearly defined.  \
 A plan for protection of backups against unauthorized access, alteration, and deletion must be established in place.  \
-There should be separation or isolation of backup copies where appropriate to reduce the impact of ransomware and other destructive events.  \
-Periodic testing of backup restoration and recovery procedures should be done regularly.  \
+There shall be separation or isolation of backup copies where appropriate to reduce the impact of ransomware and other destructive events.  \
+Periodic testing of backup restoration and recovery procedures shall be done regularly.  \
 Documented business continuity and disaster recovery responsibilities.  \
 If material deficiencies identified during recovery tests, there must be a remediation log formed of changes made. 
 
-Recovery testing should occur at least annually for critical services, and more frequently where business or contractual obligations require it.
+Recovery testing shall occur at least annually for critical services, and more frequently where business or contractual obligations require it.
 
 # 14. Third Party Risk Management
 Third parties that access organizational information, provide critical technology services, or process sensitive data will be expected to maintain a standard level of security that will ensure the protection of the company.
